@@ -4,5 +4,5 @@
 * **command +/-**: zoom up/down;
 * **command r**: compile/run/open the simulator;
 * Text will show in **console**, after inputting 'print' in 
-   **ViewController.swift** as:
+   **ViewController.swift** as:  
    `print("hello world")`
