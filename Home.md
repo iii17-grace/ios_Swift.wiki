@@ -1,1 +1,1 @@
-Welcome to the ios_Swift wiki!
+The following is the every step to explore ios development by Xcode.
