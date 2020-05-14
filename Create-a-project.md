@@ -1,4 +1,4 @@
-* Bundle Identifier(= Organization Identifier + Product name)
+* Bundle Identifier(= Organization Identifier + Product name)    
    is a only symbol in global AppStore;
 
 * **command +/-**: zoom up/down;
