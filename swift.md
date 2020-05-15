@@ -17,4 +17,22 @@
 
 * `let flag: Bool = false`: **Bool** not boolean;  
 
-* `let mini = 3.14`: will be **double**, because it will directly recognise it as double, but if we do not know the details of this variable, we should claim **double** though;   
+* `let mini = 3.14`: will be **double**, because it will directly recognise it as double, but if we do not know the details of this variable, we should claim **double** though;    
+
+* `diceImageViewL.image = UIImage(named = "dice-\(indexL)": change diceimageViewL's imageView into dice-X;   
+
+* `let diceArray = ["dice-1", "dice-2", "dice-3", "dice-4", "dice-5", "dice-6"]`: an array with String;   
+  `diceImageViewL.image = UIImage(named = diceArray[indexL]`;   
+
+* `func methodName() {}`: claim a function;   
+
+* `override func motionEnded(_ motion: UIEvent.EventSubtype, with event: UIEvent?) {code}`: Tells the receiver that a motion event has ended.  
+   motion:   
+   An event-subtype constant indicating the kind of motion. A common motion is shaking, which is indicated by UIEvent.EventSubtype.motionShake. 
+    
+   event:   
+   An object representing the event associated with the motion. 
+
+*
+
+
