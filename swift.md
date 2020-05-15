@@ -33,6 +33,57 @@
    event:   
    An object representing the event associated with the motion. 
 
-*
+* `print()`;   
+
+* hard code: e.g. print(1x) can only print 1x, cannot print 2x, so it is hard code;   
+  if we want to print 2x/3x, etc. use the parameter in the method();  
+
+* `func getMilk (nums: Int, total: Int) {}`: think more than twice about the license of the parameters -> nums: Int;   
+  then in the func{`print(\(nums))`}  or   `print("buy \(nums) bottles of milk")  pay attention to **\(nums)**;  
+  use it: `let rest = getMilk(nums: 2, total: 100)` ;  
+ 
+
+* `func getMilk (nums: Int) -> Int {return 0}`: the format for return variable is **->Int**;  
+
+* `func textSimilar (herName: String, hisName: String) -> String {}`has if-else then  
+  `if nums > 80 {  
+   }else if nums > 40 && nums <=80{   
+   }else{  
+   }`;  
+
+* `round(double)`: focus on a double variable value into 4cut5add **BUT** will return a double as well like 22 
+**.0**;   
+
+* `pow(2, 3)`: 2^3 = 2x2x2;  
+
+* `let nums = [1,2,7,4,3]`  
+  `for num in nums {print(num)}`: will print 1,2,7,4,3 is the same as for(int item:arrayName){} in java;   
+  the basic principle is: let num = nums[0], then print num;    then let num = nums[1], print num;  then...;   
+
+* `for num in 1...10{}`: is the same as for(int i=0; i<=10; i++){};  
+  `1..<10`: 10 is open, so the range is 1-9;  
+  `1>..10`: 1 is open, so the range is 2-10;  
+
+* `for i in 1...10 where i % 2 == 0 {print(i) or  print("now has \(i)")}`: will print 2,4,6,8,10 is same as for(int i=1; i<=10; i++) {if i % 2 == 0   print(i) };   
+  (pay attention:`print("has \(i-1) iphones")`
+
+* `(1...10).reversed()`: change 1->10 into 10->1;  
+
+* `func calSong (howmany total: Int) {}` -> `calSong(howmany: 10)` -> **howmany** is the name to use, but **total** is the name to run in the code, it is gurantee the frequency of different meaning of function target (which is focus on foreigner? anyway, don't mention it);  
+  **So** it will leads to:  
+  when `func calSong (_ total: Int){}` -> `calSong(10)` -> we don't need to write variable name in calSong method when want to use it, but it is mostly used in original apple documental;  
+
+
+
+
+
+
+ 
+
+
+
+
+
+
 
 
