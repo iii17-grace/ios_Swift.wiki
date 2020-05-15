@@ -8,4 +8,29 @@
 
 * ### Main.storyboard: warning: Auto Layout Localization: Views without any layout constraints may clip their content or overlap other views.  
   **Reason**: the view has no constraints with boards, so if the screen is larger than the size of **ImageView**, the image will not appear entirely;   
-  **Solution**: 
+  **Solution**:   
+
+* ### The app identifier "com.iii17-grace.MyStar" cannot be registered to your development team because it is not available. Change your bundle identifier to a unique string to try again.   
+  **Reason**: when insert a real iphone into Xcode, and set Bundle identifier, a mistake will appear, which is about the Bundle identifier is not the only one, because we have used it before on a simulator. 
+  **Solution**: one way to change Bundle identifier with a different name on app like appname**123**;  
+                another for the different version of system on real iphone and Xcode is to change the version of the Xcode project on: general - target - version chosen;  
+  
+* ### Could not launch iphone   
+  **Reason**: because the mac has not been trusted by iphone with the developer identifier;   
+  **Solution**: on iphone - general - device management - click apple - trust;  
+
+* ### The picture in **ImageView** cannot be filled to all of box   
+  **Reason**: the chosen picture in **Assets** is not the correct size with filled with 1024x1024;   
+  **Solution**: when choosing pictures in **canva.com**, try to fill pictures into the whole screen of the 1024x1024;  
+
+* ### The picture in **ImageView** has a board of white  
+  **Reason**: the chosen picture in **Assets** is not the only picture type, that means the board of the picture should be null rather than while;  
+  **Solution**: use **iconfont** or other tools to deal with the picture, let the board of pictures is null;  
+
+* ### the set name of View cannot be connected to the name in Viewcontroller  
+  **Reason**: if I just change the name in the Viewcontroller, the name we set before for the view is not changed, we can open the source code of mainstoryboard which is a xml file, it shows the connection between the view and the code is be setted with the name '1stSet', the action which change in viewcontroller cannot be synatic with the view setting;  
+  **Solution**: delete it and reconnect again in **conncection**;  
+
+
+
+
