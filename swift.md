@@ -71,9 +71,15 @@
 
 * `func calSong (howmany total: Int) {}` -> `calSong(howmany: 10)` -> **howmany** is the name to use, but **total** is the name to run in the code, it is gurantee the frequency of different meaning of function target (which is focus on foreigner? anyway, don't mention it);  
   **So** it will leads to:  
-  when `func calSong (_ total: Int){}` -> `calSong(10)` -> we don't need to write variable name in calSong method when want to use it, but it is mostly used in original apple documental;  
+  when `func calSong (_ total: Int){}` -> `calSong(10)` -> we don't need to write variable name in calSong method when want to use it, but it is mostly used in original apple documental;    
+ 
 
+* `@IBAction func touchKeys (_ sender: UIBotton) {}`: the first "_" is the meaning of null parameter outside method which we have mentioned before, like the parameter which we use it on the process of using the method and gave a name of parameter;   
+  **sender** means the object which send this command, UIButton shows the sender is a UIBotton, it is the same as `@IBOutlet weak var btn: UIButton`, the sender is the **btn** in some of the meanings;   
 
+* `if send.tag == 1 {}`
+
+* `
 
 
 
