@@ -77,7 +77,20 @@
 * `@IBAction func touchKeys (_ sender: UIBotton) {}`: the first "_" is the meaning of null parameter outside method which we have mentioned before, like the parameter which we use it on the process of using the method and gave a name of parameter;   
   **sender** means the object which send this command, UIButton shows the sender is a UIBotton, it is the same as `@IBOutlet weak var btn: UIButton`, the sender is the **btn** in some of the meanings;   
 
-* `if send.tag == 1 {}`
+* `if send.tag == 1 {}`  
+
+* `import Foundation`is everything we can use in the .swift, which after we created a .swift file it will appear;  
+
+* `import UIKit` is a more bigger package than **Foundation**, it contains Foundation;  
+
+* initialise a class:  
+```swift
+  init(text: String, ans: Bool) {
+       quesText = text
+       quesAns = ans
+  }
+
+* 
 
 
 
