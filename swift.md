@@ -88,9 +88,13 @@
   init(text: String, ans: Bool) {
        quesText = text
        quesAns = ans
-  }
-
-* 
+  }    
+```
+* judge:  
+```swift
+var name = (flag ? "yes" : "no")
+```
+*
 
 
 
