@@ -31,7 +31,7 @@
   **Reason**: if I just change the name in the Viewcontroller, the name we set before for the view is not changed, we can open the source code of mainstoryboard which is a xml file, it shows the connection between the view and the code is be setted with the name '1stSet', the action which change in viewcontroller cannot be synatic with the view setting;  
   **Solution**: delete it and reconnect again in **conncection**;  
 
-* ###CANNOT find the class which we have claimed in another .swift file###   
+* ### CANNOT find the class which we have claimed in another .swift file  
   **Reason**: the .swift file has been moved into a folder, NOT a group, so viewcontroller cannot recognise class in another folder;   
   **Solution**: remember add files into group **without** folder;  
 
