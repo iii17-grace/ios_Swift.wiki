@@ -143,6 +143,37 @@ or
 ```
 Then we can use two approaches to init;
 
+* inherit:  
+```swift
+   class Tesla:Car{
+}
+```
+Tesla is son, Car is father   
+
+* Override:  
+```swift
+   class fish:animal{
+       override func breathe (){
+             super.breathe()
+             //do sth. here
+       }
+  }   
+```   
+
+* **optional**like ? or !:  
+  `var destination:String?` -> at the beginning, there is no initialise value for it;   
+
+* if we want to use destination into print which we have mention above, we need to use `destination!` as a **wrap action **or `nil`;  
+  (but if we have not give destination a value, we print it, the code will crush, because there is no value for destination, but we try to **wrap** which means forced to figure out "?")   
+
+*  how can we use destination? as a code:**iflet**   
+```swift
+   if let dest = destination{ 
+        print(dest)
+   }
+```    
+   so we don't need to use destination! every time;
+
 * 
 
 
