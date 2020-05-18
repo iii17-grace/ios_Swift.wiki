@@ -94,6 +94,33 @@
 ```swift
 var name = (flag ? "yes" : "no")
 ```
+* `nil` is the same as `null` in java/c/etc.  
+
+* int to string:   `String(IntVariableName)`   
+  string to int:   `Int(StringVariableName)`   
+
+* set button's corner:  
+  `layer.cornerRadius - Number - 23`   
+
+* set label's corner:
+  as what done as button's, then **clip to bounds**  
+
+* **control + option + command + enter**: open assistant on right;  
+
+* **command = **: let the text in label can fit into the content;  
+
+* **stack view**  
+
+* only stack view has hug and compress, we should set the priority of these two properties, to avoid the condition that when the width of stack view has been confirmed, how to deal with the priority of two horizontal labels (high number has high priority);  
+
+* **constraint to margin**: all setting is for **margin**;  
+
+* four elements for confirming a thing on storyboard: x/y/width/height;   
+
+* **Multipller** means the radio of self:superView(or other element);  
+
+* **Autoshrink**: shrink the font as what you wanted, like minimum font size or minimum font scale;  
+
 *
 
 
