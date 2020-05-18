@@ -35,8 +35,16 @@
   **Reason**: the .swift file has been moved into a folder, NOT a group, so viewcontroller cannot recognise class in another folder;   
   **Solution**: remember add files into group **without** folder;  
 
-*
+* ### Apply type double to float or int, etc.   
+  **Reason**: a value of Int cannot do any actions with the value of double;  
+  **Solution**: Float(2) / 3 = 0.666666, float can / int, but int cannot / float;  
 
+* ### After clone .zip into our own project, but the .zip is ObjectC   
+  **Reason**: we can clone or download a completed project .zip from GitHub, but OC cannot be recognised well by swift, we need do sth,;   
+  **Solution**: whatever xcode remind, click yes - deal with it, then in the file(Quizzler-bridging-header.h) add this - `#import "ProgreeHUD.h"   
+
+* ### 
+ 
 
 
 
