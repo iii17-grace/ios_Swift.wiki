@@ -121,7 +121,31 @@ var name = (flag ? "yes" : "no")
 
 * **Autoshrink**: shrink the font as what you wanted, like minimum font size or minimum font scale;  
 
-*
+* **enum**:   
+  ```swift
+  enum Type{
+       case apple
+       case orange
+       case banana
+  }
+  var type = Type.banana
+  //var type:Type = .banana
+
+* a non-parameter constructor:  
+```swift
+  convenience init(){
+       init(name: "hello", seats: 2, type: .sports)
+  }
+or
+  convenience init(name: String){
+       init(name: "hello", seats: 2, type: .sports)
+  }
+```
+Then we can use two approaches to init;
+
+* 
+
+
 
 
 
