@@ -43,6 +43,33 @@
   **Reason**: we can clone or download a completed project .zip from GitHub, but OC cannot be recognised well by swift, we need do sth,;   
   **Solution**: whatever xcode remind, click yes - deal with it, then in the file(Quizzler-bridging-header.h) add this - `#import "ProgreeHUD.h"   
 
+* ### Leading size,etc.  
+  **Reason**: if we just confirm one orientation of a label, the size of this label **may** override other labels, we need to give a lable at least three constraints;  
+  **Solution**: we can confirm three constraints or set one constraints as <= a value;  
+
+* ### put two items into one stack view:  
+  **Reason**: two items in one stack view should be setted as it has been filled out - alignment and distribution;  
+  **Solution**: Alignment(fill) is to set the length of stack view is satify the minimise of the item's one;  
+                Alignment(center) is to set its length the same as the maximise one, so all of the items can show entirely;  
+                Distribution is to set the height of two items;   
+
+* ### After connecting one view with another one, the items cannot be shown entirely   
+  **Reason**: actually, there maybe the problem of updating or bug;   
+  **Solution**: I just move one item's position and move back, refresh, run, it goes well.   
+
+* ### This app has attempted to access privacy-sensitive data without a usage description. The app's Info.plist must contain an “NSLocationWhenInUseUsageDescription” key with a string value explaining to the user how the app uses this data   
+  **Reason**: When we use the location asked access, there should be a key or discription to tell users that we want to ask for location, if we don't tell users, there is no reasons for device to ask for location;   
+  **Solution**: **info.plist** - first one - change into - **privacy location when in use usage description**, then change value into - "a reason about why we want your location, maybe for the weather obtained";    
+
+* ### Exception	NSException *	"Delegate must respond to locationManager:didFailWithError:"	0x0000600002f09050  
+  **Reason**: in the newly apple document, there must be a method to deal with error when we ask for the location;   
+  **Solution**: 
+```swift
+func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
+        print(error)
+    }
+```
+
 * ### 
  
 
