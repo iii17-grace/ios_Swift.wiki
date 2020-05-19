@@ -174,7 +174,56 @@ Tesla is son, Car is father
 ```    
    so we don't need to use destination! every time;
 
-* 
+* apple has their own position package: import **CoreLocation**;  
+
+* let locationManager = CLLocationManager() //we can find the current location   
+  **There is no actions in CLLocationManager, the actions claims are in another protocol(CLLocationManagerDelegate) - delegate which will discuss below**       
+
+* Some function approriates Xcode to show it whenever the app appears:  
+```swift  
+override func viewWillAppear(_ animated: Bool) {
+        <#code#>
+    }   
+```
+
+* when the device wants to use the location, device may request the agreement from the device:   
+```swift
+locationManager.requestWhenInUseAuthorization()
+```
+
+* set accuracy:   
+```swift
+locationManager.desiredAccuracy = kCLLocationAccuracyHundredMeters`: set accuracy; 
+```   
+  
+* request for location, there is description when click this one - request one-time/all the time(we can change it):   
+```swift
+locationManager.requestLocation()
+```
+
+* ***A class has 3 parameter: property, method, actions***, here, we discuss **delegate**:   
+```swift
+class ViewController: UIViewController, CLLocationManagerDelegate{}
+```   
+Delegate is the same usage as Interface, just method name, no details.  
+All optional method can be chosen optional, other are must be used;      
+
+* diduplocation is used after we want to requestLocation, it means if we use requestLocation, it will use diduplocation:   
+```swift
+func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
+        <#code#>
+    }//all requests are stored in an array - [CLLocation] which concerns latitude & longitude;  
+```   
+
+* get current position's lat and lon:   
+ `let lat = locations[0].coordinate.latitude`   
+ `let lon = locations[0].coordinate.longitude`
+  **Remember** add this line into viewdidload: locationManager.delegate = self;   
+
+*  
+
+
+
 
 
 
