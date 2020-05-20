@@ -70,6 +70,23 @@ func locationManager(_ manager: CLLocationManager, didFailWithError error: Error
     }
 ```
 
+* ### sth. goes wrong when using cocoapods:   
+  [Solutions](https://juejin.im/post/5cbd44a85188250a8c22aae8#heading-12)     
+  [if no podFile](https://juejin.im/post/5d8891a06fb9a06ad16fafba)   
+
+* ### Expression implicitly coerced from 'Data?' to 'Any' **When we put let weather = JSON(json)   
+  **Reason**: we have not give respone a default value, if json is null, how can we deal with it? So the warning appears;   
+  **Solution**: we change response into responseJSON to confirm it must be a JSON:  
+```swift
+AF.request("https://api.openweathermap.org/data/2.5/weather", parameters: paras).responseJSON { response in
+            //debugPrint(response)
+            if let json = response.value{
+                let weather = JSON(json)
+                print(weather)
+            }
+        }   
+```
+
 * ### 
  
 
