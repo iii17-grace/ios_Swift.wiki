@@ -220,7 +220,18 @@ func locationManager(_ manager: CLLocationManager, didUpdateLocations locations:
  `let lon = locations[0].coordinate.longitude`
   **Remember** add this line into viewdidload: locationManager.delegate = self;   
 
-*  
+* dictionary:   
+  `let dict : [String: String] = ["name":"Grace", "age":"12", "gender":"female"]`(key:value)      
+
+* we can get one of array's value by arr[0], we can get one of dictionary's value by dict["name"], I mean `dict[key] = value`   
+
+* We can set dictionary as [String:Any] like "name":Grace, but "age":12(all keys are String, but value are not only string, it can be any variables)   
+
+* if we want to analyse JSON which we get from api, we can use **SwiftyJson** on cocoapod;   
+
+* when we use SwiftyJSON to anaylse, the next route for getting value `.String` means if "name" is null, the whole one maybe null. `.StringValue` means it will be just a ' 'then null;  
+
+* 
 
 
 
