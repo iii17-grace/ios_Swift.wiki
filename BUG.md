@@ -87,7 +87,11 @@ AF.request("https://api.openweathermap.org/data/2.5/weather", parameters: paras)
         }   
 ```
 
-* ### 
+* ### CANNOT switch to another viewcontroller by segue  
+  **Reason**: a identifier should be set firstly on segue, but a thread interrupted because the prepare function are not located on a correct position;   
+  **Solution**: move prepare method into a correct position, which is after getWeather or has a value sitution;  
+
+* 
  
 
 
