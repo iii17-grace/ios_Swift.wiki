@@ -29,7 +29,7 @@ The following is the every step to explore ios development by Xcode.
   It is just a static page for sth. about constraints practice;   
   I use stack view/horizental/vertical center, etc.   
 
-* * [Weather](https://github.com/iii17-grace/ios_Swift/wiki/06.-Weather)  
+* [Weather](https://github.com/iii17-grace/ios_Swift/wiki/06.-Weather)  
   It is an application to get city's weather, and can search for a specific city's situation;  
   It focus on the usage of **delegate** & **API** & **protocol** & **AF**, etc.   
   
