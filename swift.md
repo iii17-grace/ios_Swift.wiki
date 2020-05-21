@@ -231,7 +231,58 @@ func locationManager(_ manager: CLLocationManager, didUpdateLocations locations:
 
 * when we use SwiftyJSON to anaylse, the next route for getting value `.String` means if "name" is null, the whole one maybe null. `.StringValue` means it will be just a ' 'then null;  
 
+* Computed variable:  
+  the variable of this type cannot be detected automatically, so we need to give variables as a original value,  
+```swift
+  var iconName:String{
+      //the value of this iconName will change when the other changes;   
+        switch (condition) {
+        case 0...100:
+            return "cloudy"
+        case 100...200:
+            return "fog"
+        default:
+            return: "sunny"
+  } 
+```   
+
+* round(): 4 throw, 5 add;   
+
+* we can create an extention viewcontroller outside of the main viewcontroller to avoid inconvenience of the huge code;   
+
+* there will be a **prepare** method on the second viewcontroller About segue;   
+
+* how to switch one controller to another one:   
+```swift
+override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        // Get the new view controller using segue.destination.
+        // Pass the selected object to the new view controller.
+        if segue.identifier == "selectCity"{
+            segue.destination as! SelectCityController
+        }
+    }
+```
+
+* as   as!   as?    :   
+  `Int(3.2)   =    3.2 as Int`- up transfer, from sub to father;   
+  `as! and as?` = down transfer, from father to son, one is must, one is optional - **upcasting**;   
+
+*   Individual delegate:  
+```swift
+protocol SelectCityDelegate {
+    func didChangeCity()
+}
+var delegate:SelectCityDelegate?
+@IBAction func changeCityBtn(_ sender: Any) {
+        delegate?.didChangeCity()
+    }
+vc.delagate = self; 
+```
+
+* let current page disapper:  `dismiss(animated: true, completion: nil)`   
+
 * 
+  
 
 
 
